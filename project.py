@@ -1,3 +1,5 @@
+import os
+os.environ["QT_QPA_PLATFORM"] = "offscreen"
 from ultralytics import YOLO
 import cv2, csv, json, os, random, time, logging, requests, threading, pyttsx3
 import numpy as np
