@@ -1,0 +1,286 @@
+2026-09-20 18:07:33,256 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-09-20 18:08:04,949 - WARNING - Overcrowding Protocol Active! Live Population Count: 6 units.
+2026-09-20 18:08:05,492 - INFO - Boundary Cross Event: Exit logged for Entity ID 20
+2026-09-20 18:08:05,493 - INFO - Boundary Cross Event: Exit logged for Entity ID 19
+2026-09-20 18:08:06,547 - INFO - Boundary Cross Event: Entry logged for Entity ID 19
+2026-09-20 18:08:06,626 - INFO - Boundary Cross Event: Entry logged for Entity ID 20
+2026-09-20 18:08:07,900 - INFO - Boundary Cross Event: Exit logged for Entity ID 11
+2026-09-20 18:08:10,400 - INFO - Boundary Cross Event: Entry logged for Entity ID 11
+2026-09-20 18:08:31,348 - INFO - --- Smart Crowd Analytics System Safely Terminated ---
+2026-09-20 18:11:30,799 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-09-20 18:12:08,492 - INFO - --- Smart Crowd Analytics System Safely Terminated ---
+2026-09-20 18:22:20,750 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-09-20 18:25:04,591 - INFO - --- Smart Crowd Analytics System Safely Terminated ---
+2026-09-20 21:13:58,649 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-09-20 21:14:50,469 - INFO - --- Smart Crowd Analytics System Safely Terminated ---
+2026-09-28 20:47:06,768 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-09-28 20:48:21,631 - INFO - --- Smart Crowd Analytics System Safely Terminated ---
+2026-11-15 17:38:31,171 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-11-15 17:38:49,789 - INFO - Boundary Cross Event: Entry logged for Entity ID 2
+2026-11-15 17:38:56,148 - INFO - --- Smart Crowd Analytics System Safely Terminated ---
+2026-11-27 20:59:52,706 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-11-27 21:00:38,026 - INFO - --- Smart Crowd Analytics System Stopped ---
+2026-11-27 21:00:57,890 - INFO - --- Smart Crowd Analytics System Initialized ---
+2026-11-27 21:01:11,473 - INFO - Boundary Cross Event: Exit logged for Entity ID 1
+2026-11-27 21:01:16,522 - INFO - Boundary Cross Event: Entry logged for Entity ID 1
+2026-11-27 21:01:35,063 - INFO - Boundary Cross Event: Exit logged for Entity ID 2
+2026-11-27 21:01:39,928 - INFO - Boundary Cross Event: Entry logged for Entity ID 2
+2026-11-27 21:02:31,954 - INFO - --- Smart Crowd Analytics System Stopped ---
+2026-11-27 21:55:08,050 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 21:55:18,112 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 21:55:28,188 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 21:56:35,703 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 21:56:45,715 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 22:04:37,469 - INFO - Telegram alert sent successfully.
+2026-11-27 22:04:43,976 - INFO - Telegram alert sent successfully.
+2026-11-27 22:11:06,951 - INFO - Telegram alert sent successfully.
+2026-11-27 22:11:50,491 - INFO - Telegram alert sent successfully.
+2026-11-27 22:12:12,013 - INFO - Telegram alert sent successfully.
+2026-11-27 22:12:18,752 - INFO - Telegram alert sent successfully.
+2026-11-27 22:19:08,430 - INFO - Telegram alert sent successfully.
+2026-11-27 22:19:22,629 - INFO - Telegram alert sent successfully.
+2026-11-27 22:19:32,401 - INFO - Telegram alert sent successfully.
+2026-11-27 22:34:39,448 - INFO - Telegram alert sent successfully.
+2026-11-27 22:34:50,064 - INFO - Telegram alert sent successfully.
+2026-11-27 22:34:59,034 - INFO - Telegram alert sent successfully.
+2026-11-27 22:35:10,147 - INFO - Telegram alert sent successfully.
+2026-11-27 22:44:21,239 - INFO - Telegram alert sent successfully.
+2026-11-27 22:44:29,323 - INFO - Telegram alert sent successfully.
+2026-11-27 22:44:39,993 - INFO - Telegram alert sent successfully.
+2026-11-27 22:44:50,249 - INFO - Telegram alert sent successfully.
+2026-11-27 22:45:00,346 - INFO - Telegram alert sent successfully.
+2026-11-27 23:20:58,381 - INFO - Could not import comtypes.gen, trying to create it.
+2026-11-27 23:20:58,383 - INFO - Created comtypes.gen directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:20:58,384 - INFO - Writing __init__.py file: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen\__init__.py'
+2026-11-27 23:20:58,411 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:20:58,444 - INFO - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2026-11-27 23:20:58,454 - INFO - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2026-11-27 23:20:58,606 - INFO - # Generating comtypes.gen.SpeechLib
+2026-11-27 23:20:58,614 - INFO - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2026-11-27 23:20:58,616 - INFO - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2026-11-27 23:20:58,631 - INFO - # Generating comtypes.gen.stdole
+2026-11-27 23:21:06,261 - ERROR - Voice Alert Error: run loop already started
+2026-11-27 23:24:21,480 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:24:21,571 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-27 23:24:21,571 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:24:31,540 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:24:41,618 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:24:51,700 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:25:01,804 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:25:11,880 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:36:30,848 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:36:30,960 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-27 23:36:30,961 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:36:40,942 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:36:51,002 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:38:25,739 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:38:25,860 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-27 23:38:25,860 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:38:36,183 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:38:46,265 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:38:57,830 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:39:11,132 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:39:53,451 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:39:53,523 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-27 23:39:53,524 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:40:05,676 - ERROR - Telegram Alert Failed: Failed to parse: https://telegram.org9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto
+2026-11-27 23:43:29,511 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-27 23:43:29,512 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-27 23:43:33,841 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-27 23:43:47,115 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-28 16:12:42,153 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020417672F90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-28 16:12:42,309 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-28 16:12:42,310 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-28 16:12:56,249 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002041D0A0410>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-28 16:15:07,492 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-28 16:15:07,496 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-28 16:15:13,874 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-28 16:15:31,973 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-28 16:15:42,064 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 19:54:35,627 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002CE8CF834D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 19:54:35,766 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 19:54:35,767 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 19:54:49,853 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002CE8CEE7ED0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:38:46,402 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002AAFB3E2F90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:38:46,538 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 20:38:46,538 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 20:38:58,628 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002AA81CBC410>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:39:33,785 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002AA81CD02D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:46:14,232 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E1875574D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:46:14,358 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 20:46:14,358 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 20:46:30,647 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001E1874B6E90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:50:18,729 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002895CF774D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:50:18,834 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 20:50:18,835 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 20:50:35,963 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002895C05C410>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:58:33,417 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023C46F63CB0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 20:58:33,494 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 20:58:33,495 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:02:08,830 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001518DE93380>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:02:08,937 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:02:08,937 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:19:21,599 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000191FFB14440>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:19:21,720 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:19:21,720 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:19:31,700 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000191853042D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:19:41,743 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001918530C2D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:19:51,930 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000191F779EE90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:20:03,758 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000191FEBBA990>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:20:17,662 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001918530C7D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:20:27,665 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001918530C910>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:20:58,078 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EFDA028EC0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:20:58,136 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:20:58,137 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:21:11,904 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EFDA02D6D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:25:23,158 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001C65353F230>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-11-30 21:25:23,267 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:25:23,267 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:47:30,835 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:47:30,836 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:47:36,830 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:47:47,512 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:53:43,322 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:53:43,323 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:53:49,701 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:53:59,490 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:54:09,299 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:55:58,272 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 21:55:58,273 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 21:56:06,479 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 21:56:14,767 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:56:24,690 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-11-30 21:56:33,920 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 21:56:44,057 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:03:24,086 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 22:03:24,087 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 22:03:29,772 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:03:39,435 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:06:50,941 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 22:06:50,942 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 22:06:55,665 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:07:05,930 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:07:16,587 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:07:25,694 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:07:35,077 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:42:40,504 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-30 22:42:40,504 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-11-30 22:42:44,739 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:42:55,141 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:43:06,076 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:43:21,580 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:43:27,047 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:43:34,820 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:43:45,830 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:43:57,116 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:44:04,934 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:44:17,230 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:44:25,198 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-11-30 22:44:36,865 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-12-01 10:53:50,408 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B171247620>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:53:50,522 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-01 10:53:50,522 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-01 10:54:00,515 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B17150C410>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:54:10,725 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B17150CE10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:54:20,766 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B169D92E90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:54:30,898 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B17119A850>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:54:40,944 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B1720D3B10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:55:36,081 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000022110E93380>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:55:36,185 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-01 10:55:36,186 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-01 10:55:46,703 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000022110E1B390>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:56:15,898 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000022111364E10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:56:28,754 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000022109A02AD0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:56:50,876 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029ACADBC2F0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:56:50,945 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-01 10:56:50,946 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-01 10:57:00,948 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029ACFFCC410>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:57:10,966 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029ACFFCCE10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:57:21,089 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029AC2A12E90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:57:31,112 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029AC9E3A850>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 10:57:41,204 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029ACFFCD310>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 17:07:24,080 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000238F6BF3770>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 17:07:24,251 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\garim\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-01 17:07:24,252 - INFO - Using writeable comtypes cache directory: 'C:\Users\garim\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-01 17:07:34,199 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000238FCC58410>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 17:07:44,318 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000238FCC58E10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 17:07:54,427 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000238EFF82E90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-01 17:08:04,511 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000238FCC59090>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 21:58:34,920 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-02 21:58:34,921 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-02 21:58:38,177 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:01:41,544 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-02 22:01:41,547 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-02 22:01:44,157 - INFO - Telegram alert sent: PERSON FALL DETECTED
+2026-12-02 22:01:57,415 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:02:11,112 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:10:12,518 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F710AD010>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:10:12,586 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-02 22:10:12,586 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-02 22:10:27,704 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685BD0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:10:42,110 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685450>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:10:55,989 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F6BAB65D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:11:06,790 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685D10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:11:22,150 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685E50>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:11:39,793 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74686350>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:11:57,277 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F6BAB65D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:12:07,362 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74686850>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:12:17,502 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74686210>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:12:28,045 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685D10>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:12:44,090 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685A90>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:12:55,188 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F746851D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:13:08,947 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685BD0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:13:36,427 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F6BAB65D0>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:14:00,638 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74686990>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:14:26,478 - ERROR - Telegram Alert Failed: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot9224878044:AAGkzCpye1OW8TrWOzRlYVy6VWWZvsh-vdc/sendPhoto (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F74685810>: Failed to resolve 'api.telegram.org' ([Errno 11001] getaddrinfo failed)"))
+2026-12-02 22:23:00,563 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-02 22:23:00,564 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-02 22:23:03,934 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:23:17,246 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:23:30,425 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:23:39,853 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:23:52,099 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:24:10,308 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-12-02 22:24:25,053 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:24:37,473 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:24:53,267 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:25:12,237 - INFO - Telegram alert sent: PERSON FALL DETECTED
+2026-12-02 22:25:29,474 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:25:37,031 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:26:09,137 - INFO - Telegram alert sent: PERSON FALL DETECTED
+2026-12-02 22:29:41,796 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-02 22:29:41,797 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-02 22:29:45,106 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:29:56,532 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:30:05,878 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:30:16,919 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:30:28,661 - ERROR - Telegram Alert Failed: ('Connection aborted.', TimeoutError('The write operation timed out'))
+2026-12-02 22:30:36,729 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:30:46,346 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-02 22:30:59,260 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:40:09,618 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-03 11:40:09,620 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-03 11:40:15,122 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:40:23,830 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:40:33,157 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:40:44,788 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:40:53,517 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:41:04,333 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:41:13,892 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:41:24,185 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:41:34,484 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:41:44,529 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:41:53,944 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:42:03,612 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:42:15,414 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:42:23,678 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:42:34,793 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:42:43,955 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:42:54,005 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 11:43:04,731 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 12:06:19,069 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-03 12:06:19,070 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2026-12-03 12:06:21,046 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 12:06:33,125 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 12:06:42,928 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 12:06:52,561 - INFO - Telegram alert sent: OVERCROWD ALERT
