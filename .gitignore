@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+logs/
+alerts/
+crowd.mp4
+live_frame.jpg
+crowd_analytics.csv
+yolov8n.pt
