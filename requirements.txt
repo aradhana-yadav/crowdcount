@@ -4,3 +4,4 @@ plotly
 ultralytics
 numpy
 pyttsx3
+opencv-python-headless
