@@ -3,3 +3,4 @@ pandas
 plotly
 ultralytics
 numpy
+pyttsx3
