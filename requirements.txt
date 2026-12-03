@@ -1,6 +1,5 @@
 streamlit
 pandas
 plotly
-numpy
-opencv-python-headless
 ultralytics
+numpy

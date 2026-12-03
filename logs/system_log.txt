@@ -284,3 +284,5 @@
 2026-12-03 12:06:33,125 - INFO - Telegram alert sent: OVERCROWD ALERT
 2026-12-03 12:06:42,928 - INFO - Telegram alert sent: OVERCROWD ALERT
 2026-12-03 12:06:52,561 - INFO - Telegram alert sent: OVERCROWD ALERT
+2026-12-03 13:03:28,886 - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\hp5cd\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-12-03 13:03:28,887 - INFO - Using writeable comtypes cache directory: 'C:\Users\hp5cd\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
